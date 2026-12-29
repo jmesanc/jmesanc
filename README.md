@@ -1,120 +1,38 @@
-
 # José A. Mejía Sánchez
 
-### AI Engineering | Data Science | Senior Solution Architecture
+**Senior Solution Architect | Data Scientist | AI Engineering**
 
-Systems Engineer | MSc in Data Science | PMP
+Systems Engineer · MSc in Data Science · PMP
 
-## About Me
+Bogotá, Colombia | Open to international remote opportunities
 
-I am a Systems Engineer with a Master's degree in Data Science
-and extensive professional experience in enterprise architecture,
-solution design, software engineering, systems integration,
-and technology project management.
+## Professional profile
 
-My professional focus combines artificial intelligence,
-machine learning, data science, and enterprise architecture
-to design scalable, reliable, and business-oriented solutions.
+I am a Systems Engineer with a Master's degree in Data Science, a postgraduate specialization in Project Management, and extensive professional experience in enterprise architecture, solution design, software engineering, systems integration, and technology project management.
 
-I am particularly interested in bridging the gap between
-AI capabilities and real-world enterprise systems.
+I combine an architectural perspective with analytical and engineering skills to design scalable, maintainable solutions that address business needs.
 
-## Technical Expertise
+## Areas of expertise
 
-### Artificial Intelligence & AI Engineering
+| Domain | Technical focus |
+| --- | --- |
+| Enterprise & Solution Architecture | Enterprise integration, SOA, microservices, APIs, cloud and hybrid architectures, Salesforce |
+| Data Science & Machine Learning | Predictive modeling, statistical analysis, classification, clustering, neural networks, graph and geospatial analytics |
+| Data Engineering | Python, SQL, R, Apache Spark, data transformation, validation, ETL and integration |
+| AI Engineering (current development focus) | LLM integration, context and token management, model selection, latency, rate limiting, evaluation and human review |
+| Software Delivery | CI/CD, Docker, Kubernetes, architecture documentation and project management |
 
-Current areas of development and technical exploration:
+## Education and certifications
 
-- Large Language Model (LLM) integration
-- Generative AI application architecture
-- Prompt engineering and context management
-- Token consumption and cost optimization
-- Model selection and routing strategies
-- Latency optimization and asynchronous processing
-- Rate limiting, retry policies, and fallback mechanisms
-- AI evaluation, observability, security, and privacy
-- Human-in-the-loop architectures
-
-### Data Science & Machine Learning
-
-- Supervised and unsupervised learning
-- Predictive analytics and statistical modeling
-- Random Forest and XGBoost
-- Artificial neural networks
-- Classification, regression, and clustering
-- Time series forecasting
-- Feature engineering and dimensionality reduction (PCA)
-- Hyperparameter optimization and model evaluation
-- Network science and graph analytics
-- Geospatial data analytics
-
-### Data Engineering
-
-- Python, SQL, R, and Apache Spark
-- Data preprocessing and transformation
-- Data quality and validation
-- ETL and data integration
-- Databricks, Hadoop, and Snowflake
-- Relational and NoSQL databases
-- PostgreSQL and PostGIS
-
-### Enterprise & Solution Architecture
-
-- Enterprise application integration
-- Service-Oriented Architecture (SOA)
-- Microservices and distributed systems
-- REST APIs, SOAP, and event-driven architectures
-- Synchronous and asynchronous integration
-- Cloud and on-premises architectures
-- Salesforce architecture and integration
-- CI/CD, Docker, and Kubernetes
-- UML, BPMN, ArchiMate, and C4 modeling
-
-## Education & Professional Certifications
-
-- Master's Degree in Data Science
+- Master's degree in Data Science
 - Systems Engineering
-- Postgraduate Specialization in Project Management
+- Postgraduate specialization in Project Management
 - Project Management Professional (PMP)
 - Scrum Master
 - Salesforce Certified Administrator
 - SOA Architecture Certification
 
-## Portfolio Roadmap
+## Engineering approach
 
-The following projects represent my current portfolio
-development and academic project recovery initiatives.
+I value evidence-based decisions, clear interfaces, secure integrations, reproducibility, automated testing, and the explicit evaluation of performance, cost, reliability, and maintainability trade-offs.
 
-| Project | Technical Focus | Status |
-| --- | --- | --- |
-| LLM Intelligent Gateway | LLM integration, routing, token budgets, latency and rate limiting | Planned |
-| LexIA | Intelligent legal document analysis and human review | MVP in development |
-| Intervia AI | Real-time conversational AI and asynchronous processing | In development |
-| Social Network Graph Analytics | Network science, nodes, edges and graph analysis | Academic work recovery |
-| E-Commerce Predictive Analytics | Machine learning and purchase intention prediction | Academic work recovery |
-| Geospatial Data Analytics | Spatial data processing and analysis | Academic work recovery |
-
-Project repositories, technical documentation, reproducible
-experiments, and measured results will be published as
-they are validated.
-
-## Engineering Principles
-
-- Clean and maintainable architecture
-- Security and privacy by design
-- Evidence-based technical decisions
-- Automated testing and reproducibility
-- Performance and cost optimization
-- Technical documentation and traceability
-- Responsible artificial intelligence
-- Continuous improvement
-
-## Professional Interests
-
-AI Engineering, Generative AI, Data Science,
-Machine Learning, Data Engineering,
-Enterprise Architecture, and Cloud Integration.
-
-## Location
-
-Bogota, Colombia | Open to international remote opportunities
